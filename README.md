@@ -4,6 +4,8 @@ A **Spring Boot 4 / Java 25** REST service that ingests streaming courier geoloc
 
 Built on **Clean Architecture + Hexagonal (Ports & Adapters) + DDD tactical patterns**, with a strict inward‑only dependency direction across three Maven modules.
 
+**Presentation slides:** [From Chaos to Clarity: Hexagonal, Onion, Clean Architectures](https://speakerdeck.com/pelinsarihan/fromchaostoclarity-speakerdeck)
+
 ---
 
 ## Table of Contents
